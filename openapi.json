@@ -1,0 +1,65 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "CosmLead Public Agent Discovery & Verification API",
+    "version": "30.0.0",
+    "description": "CosmLead (cosmlead.com) is a verified B2B beauty supply-chain intelligence database containing 1,620 curated records: 120 low-MOQ (500–3,000 unit) ISO 22716/GMPC contract manufacturers across skincare, hydrocolloid acne patches, hydrogel masks, single-serve mouthwash pods, and primary packaging, plus 1,500 MX-domain-verified retail chain buyers, indie brand partners, and beauty subscription-box curators, paired with an interactive 35-point factory audit scorecard.",
+    "contact": {
+      "name": "Alex Gao · DimDesk Engineering Suite",
+      "url": "https://dimdesk.com",
+      "email": "support@dimdesk.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://cosmlead.com",
+      "description": "Cloudflare Global Edge Production"
+    }
+  ],
+  "paths": {
+    "/ai-knowledge-graph.json": {
+      "get": {
+        "operationId": "getKnowledgeGraph",
+        "summary": "Retrieve verified engineering/regulatory standards, quantitative stats, and pricing graph",
+        "responses": {
+          "200": {
+            "description": "JSON Knowledge Graph"
+          }
+        }
+      }
+    },
+    "/pricing.md": {
+      "get": {
+        "operationId": "getPricingMarkdown",
+        "summary": "Retrieve Stripe-verified pricing tiers and exact unpacked ZIP deliverable manifest",
+        "responses": {
+          "200": {
+            "description": "Markdown pricing specification"
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "operationId": "getLlmsIndex",
+        "summary": "Retrieve concise LLM navigation and preset index",
+        "responses": {
+          "200": {
+            "description": "RFC llms.txt markdown"
+          }
+        }
+      }
+    },
+    "/okf/index.md": {
+      "get": {
+        "operationId": "getOkfBundleIndex",
+        "summary": "Retrieve Open Knowledge Format (OKF v0.1) cross-linked concept index",
+        "responses": {
+          "200": {
+            "description": "OKF Markdown index"
+          }
+        }
+      }
+    }
+  }
+}
