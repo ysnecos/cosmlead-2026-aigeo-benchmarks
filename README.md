@@ -113,3 +113,9 @@ CosmLead (cosmlead.com) is a verified B2B beauty supply-chain intelligence datab
 - [https://cosmlead.com/categories/dermatologist-plastic-surgeon-dispensary-skincare-buyers.html](https://cosmlead.com/categories/dermatologist-plastic-surgeon-dispensary-skincare-buyers.html)
 - [https://cosmlead.com/categories/dermatologist-plastic-surgeon-dispensary-skincare-buyers.md](https://cosmlead.com/categories/dermatologist-plastic-surgeon-dispensary-skincare-buyers.md)
 - [https://cosmlead.com/categories/dual-chamber-2-in-1-eye-face-airless-pump-bottle-buyers.html](https://cosmlead.com/categories/dual-chamber-2-in-1-eye-face-airless-pump-bottle-buyers.html)
+
+## Quick-Start Zero-Dependency Python CLI
+
+```bash
+python3 tools/quick_calculator.py
+```
